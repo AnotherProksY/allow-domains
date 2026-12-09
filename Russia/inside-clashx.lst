@@ -12,6 +12,7 @@ DOMAIN-SUFFIX,7tv.app
 DOMAIN-SUFFIX,7tv.io
 DOMAIN-SUFFIX,9tv.co.il
 DOMAIN-SUFFIX,a-vrv.akamaized.net
+DOMAIN-SUFFIX,a.clarity.ms
 DOMAIN-SUFFIX,a0.muscache.com
 DOMAIN-SUFFIX,abercrombie.com
 DOMAIN-SUFFIX,abook-club.ru
@@ -76,6 +77,7 @@ DOMAIN-SUFFIX,antigravity.google
 DOMAIN-SUFFIX,antigravity.googleapis.com
 DOMAIN-SUFFIX,any.do
 DOMAIN-SUFFIX,aol.com
+DOMAIN-SUFFIX,api-global.adspower.net
 DOMAIN-SUFFIX,api.adspower.net
 DOMAIN-SUFFIX,api.data4.net
 DOMAIN-SUFFIX,api.jetbrains.ai
@@ -295,6 +297,7 @@ DOMAIN-SUFFIX,dorama.live
 DOMAIN-SUFFIX,doramalive.ru
 DOMAIN-SUFFIX,doramy.club
 DOMAIN-SUFFIX,dovod.online
+DOMAIN-SUFFIX,download.adspower.net
 DOMAIN-SUFFIX,download3.omnissa.com
 DOMAIN-SUFFIX,downloads.intercomcdn.com
 DOMAIN-SUFFIX,doxa.team
@@ -494,6 +497,7 @@ DOMAIN-SUFFIX,htmhell.dev
 DOMAIN-SUFFIX,httptoolkit.com
 DOMAIN-SUFFIX,hume.ai
 DOMAIN-SUFFIX,hybrid-analysis.com
+DOMAIN-SUFFIX,i.clarity.ms
 DOMAIN-SUFFIX,i.sakh.com
 DOMAIN-SUFFIX,ibm.com
 DOMAIN-SUFFIX,ibytedtos.com
@@ -535,7 +539,9 @@ DOMAIN-SUFFIX,internmeta.net
 DOMAIN-SUFFIX,intuit.com
 DOMAIN-SUFFIX,intuitibits.com
 DOMAIN-SUFFIX,ionos.com
+DOMAIN-SUFFIX,ip-scan.adspower.net
 DOMAIN-SUFFIX,iptv.online
+DOMAIN-SUFFIX,ipv2-scan.adspower.net
 DOMAIN-SUFFIX,is.fi
 DOMAIN-SUFFIX,istories.media
 DOMAIN-SUFFIX,itch.io
@@ -969,6 +975,7 @@ DOMAIN-SUFFIX,seconddinnertech.com
 DOMAIN-SUFFIX,selezen.org
 DOMAIN-SUFFIX,semnasem.org
 DOMAIN-SUFFIX,semrush.com
+DOMAIN-SUFFIX,sentry.adspower.com
 DOMAIN-SUFFIX,sentry.dev
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sephora.com
@@ -1066,6 +1073,7 @@ DOMAIN-SUFFIX,swapd.co
 DOMAIN-SUFFIX,swissinfo.ch
 DOMAIN-SUFFIX,synoforum.com
 DOMAIN-SUFFIX,sys-test.adspower.net
+DOMAIN-SUFFIX,sys.adspower.net
 DOMAIN-SUFFIX,syslog-ng.com
 DOMAIN-SUFFIX,t-invariant.org
 DOMAIN-SUFFIX,t.co
@@ -1259,6 +1267,7 @@ DOMAIN-SUFFIX,www.airbnb.com
 DOMAIN-SUFFIX,www.airbnb.ru
 DOMAIN-SUFFIX,www.amazon.com
 DOMAIN-SUFFIX,www.chattti.com
+DOMAIN-SUFFIX,www.clarity.ms
 DOMAIN-SUFFIX,www.whatsapp.com
 DOMAIN-SUFFIX,www3.corsair.com
 DOMAIN-SUFFIX,x-minus.pro
